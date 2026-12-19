@@ -1,0 +1,124 @@
+---
+title: LessPartyWindow
+description: "A mod that rebuilds the BombSquad party window in the game's own style, adding global chat, private chats, friends, word censoring, translations and much more."
+publishedAt: 2026-11-14
+author: Less
+tags: [mod, chat, servers, tools, experimental]
+category: mod
+gallery:
+  - { type: image, src: /mods/lesspartywindow/login.webp, alt: "Login screen" }
+  - { type: image, src: /mods/lesspartywindow/manage_account.webp, alt: "Account management" }
+  - { type: image, src: /mods/lesspartywindow/dm.webp, alt: "Private chat" }
+  - { type: image, src: /mods/lesspartywindow/notifications.webp, alt: "Notifications" }
+  - { type: image, src: /mods/lesspartywindow/search_accounts.webp, alt: "Account search" }
+  - { type: image, src: /mods/lesspartywindow/friends_search.webp, alt: "Friends search" }
+  - { type: image, src: /mods/lesspartywindow/server_filter.webp, alt: "Server filter" }
+  - { type: image, src: /mods/lesspartywindow/autoreplays.webp, alt: "Auto replays" }
+  - { type: image, src: /mods/lesspartywindow/preferences.webp, alt: "Preferences" }
+  - { type: image, src: /mods/lesspartywindow/settings.webp, alt: "Mod settings" }
+  - { type: image, src: /mods/lesspartywindow/gallery/block_people.gif, alt: "Blocking people" }
+  - { type: image, src: /mods/lesspartywindow/gallery/nicknames.gif, alt: "Custom nicknames" }
+  - { type: image, src: /mods/lesspartywindow/gallery/filter_party.gif, alt: "Party filter" }
+  - { type: image, src: /mods/lesspartywindow/gallery/servermanager.gif, alt: "Server manager" }
+  - { type: video, src: /mods/lesspartywindow/gallery/LessPartyWindow_1.webm, poster: /mods/lesspartywindow/banner-lessparty.avif, alt: "LessPartyWindow demo" }
+cover: /mods/lesspartywindow/banner-lessparty.avif
+---
+
+A mod that takes the default party window of the game and rebuilds it with the same in-game style, adding global chat, private chats, friends, word censoring, translations, and much more.
+
+## Features
+
+### Account
+
+- Lux account: sign in or create an account from the party window, with terms of use and privacy policy linked on the login screen.
+- Manage account: change your name, nickname, description or password; change your character color and highlight; manage active sessions; delete your account.
+- Log out at any time.
+
+![LessPartyWindow login screen](/mods/lesspartywindow/login.webp)
+
+### Direct Messages (DM)
+
+- Global chat: meet and chat with people from all over the world to play together.
+  - Mute the chat if you want (notifications come disabled by default).
+  - Get notifications to stay active.
+  - Mute or permanently block people.
+  - Report players for several reasons: toxicity, spam, abuse, etc.
+  - View the account of the people talking in the global chat, send them a friend request, and view their BombSquad v2 account.
+  - Translate their messages to your language, whichever you pick in the translation settings inside the mod.
+- Private chats: add anyone who has the mod and talk with them without anyone seeing it.
+  - Invite them to play.
+  - Send them images, mods, and game replays.
+  - Is your friend being annoying? No problem, block them for a few minutes.
+- Notifications: choose the type of notification you want to receive, both for DMs and matches. Coming soon: custom sounds.
+
+![Private chat window](/mods/lesspartywindow/dm.webp)
+
+### Social
+
+- Search accounts by name and open their profile.
+- Profile search: view play time, trophies, linked accounts, current rank...
+- Add players from the current match as friends to find them easily later.
+- Friends search: see which server your friends are in and join them directly.
+- Block players from the current match.
+- Set custom nicknames for friends or known players.
+- Filter party: choose whose messages you want to see (friends, people with a nickname, etc.).
+- Word censoring: hide vulgar or toxic words in DMs or any party (available in multiple languages).
+- See the server IP and port while you are connected to one.
+- See the full profile of a person when they send messages.
+- See the servers and gather list while in a match, without having to leave it.
+
+![Account search](/mods/lesspartywindow/search_accounts.webp)
+
+### Servers
+
+- Server filter: block servers from the list, see who is on a server without joining it, and create server shortcuts.
+- Player search: find blocked players or friends and know where they are playing; history of recent servers and favourites.
+- When you join a match you get a player monitor that tells you instantly who joins, whether it is anyone, a friend, has a nickname, or is blocked.
+- Messages sent on the server are shown in a server logs window.
+- See the messages a person you found in a match has sent over time, knowing which servers they played in, when they last played, and their BombSquad profile.
+- Server manager: if you are an ADMIN or moderator of a BombSquad server, manage your servers with a configurable manager.
+  - List the players of the server.
+  - Get their account ID, client ID, v2 name, PB, etc.
+  - Create commands and use them with an easy user interface applied to the player you select.
+
+![Server filter](/mods/lesspartywindow/server_filter.webp)
+
+### Replays and Camera
+
+- Auto-replays: they come disabled by default, enable them in the mod settings.
+- In a match, the options menu gives you the option to save a replay instantly and name it whatever you want.
+- Remember to download an auto-saved replay as soon as possible: if it exceeds the max limit, the oldest ones start being replaced.
+- Camera: move the camera to any position you want and save specific positions to use whenever you want inside a match.
+- Enable or disable camera persistence, so when you close and open the game it sets the last configured camera.
+- Coming soon: a way to take small clips from a match, as far as the game engine allows it.
+
+![Auto replays](/mods/lesspartywindow/autoreplays.webp)
+
+### Preferences
+
+- Language support: Spanish, English, Portuguese, Russian, Hindi, Malayalam, Indonesian.
+- Colors: pick any color you want and every mod window gets configured from it with a calculated palette, or create your own palette with a color for each thing.
+- Settings: configure the mod however you want, enable or disable buttons, support for SMALL, MEDIUM and LARGE scales, reset settings to default, and many more things.
+- Updates: enable or disable auto-updates, and check the changelog every time there is an update.
+
+![Mod preferences](/mods/lesspartywindow/preferences.webp)
+
+### Auto-Kicker
+
+- Automatically kick players who repeatedly rejoin after being kicked, helping prevent them from avoiding moderation by leaving the match.
+
+![Auto kicker](/mods/lesspartywindow/autokick.webp)
+
+### Player Stats
+
+- `/ping all`: check the ping of all players using a customizable command.
+- View kills, scores, and other available match statistics on supported servers running updated versions of BombSquad.
+
+![Player stats](/mods/lesspartywindow/stats.webp)
+
+### BS Remote (Experimental)
+
+- Experimental integration of BS Remote, configurable in the mod settings under the **Developers** section.
+- Customize in-game music, randomize maps, change map colors, and more.
+
+![BS Remote](/mods/lesspartywindow/bsremote_1.webp)
